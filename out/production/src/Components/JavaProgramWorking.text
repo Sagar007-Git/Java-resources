@@ -1,0 +1,45 @@
+Java? - Platform independent Programming language
+    - OOPs
+    - Portability - WORA [Write once Run Anywhere]
+
+`````-- Java program -> compiler -> ByteCode -> *JVM* -> Machine code -> CPU -> o/p ```
+
+````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````
+````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````
+3 Components - JVM/JRE/JDK
+    JVM [Java Virtual Machine]
+        - abstract machine [not physical machine]
+        - Platform dependent
+        - JIT compiler (Just In Time) [byte code -> machine code]
+
+    JRE [Java Runtime Environment]
+        - JVM + class library
+        - all the files required to resolve the byte code will be present here
+
+    JDK [Java Development Kit]
+        - we get programming language to code
+        - compiler [javac] .java file -> .class file
+
+--------- JVM, JDK, JRE -> all are platform DEPENDENT, but the bytecode is independent ----------------
+
+````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````
+``````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````
+
+Java Standard Edition (JSE) -> core java (classes, multithreading)
+
+Java Enterprise Edition (JEE) [Jakarta EE] -> JSE + APIs [transactional, servlets, JSP] - building large scale application
+
+Java Micro/Mobile Edition (JME) -> APIs for mobile application
+
+```````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````
+````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````
+
+bytecode-> JVM -> calls main() method
+
+````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````
+````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````
+
+Why only one public class????
+    - why main() inside public class? - JVM should access method
+    - public class name should be same as file name?? - if many public classes in single file, JVM gets confused to call which class's main() method
+

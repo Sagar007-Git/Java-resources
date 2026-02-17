@@ -1,0 +1,20 @@
+1. Object is real world entity - that has
+    - behaviour/state
+    - properties/function
+
+2. POP (Procedural Oriented Programming)
+    - programs are divided into functions
+    - doesn't provide proper way to hide data,
+    - gives more importance to the FUNCTIONS and data move freely
+      through one-to-another func - any func can change the data
+    - no overloading, no inheritance, no code-reusability
+
+3. OOPs
+    - program is divided into OBJECT
+    - objects provide data hiding and give more importance to the data
+    - data is binding with the func - to access the data we need to call teh func
+    - overloading, inheritance and code-reusability - all are possible
+
+4. Class - template/blueprint
+    - to create a object we need class
+

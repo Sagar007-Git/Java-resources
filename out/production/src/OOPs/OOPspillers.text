@@ -1,0 +1,30 @@
+1. DATA ABSTRACTION - working is unknownwjchjhcbehev 2j vejv
+    - it hides internal implementation and shows only essential functionality to the user
+    - achieved through interface and abstract classes
+    - Ex : # Car - we apply break and car stops, how?? - that is abstracted to us
+           # call some person - how call connection is made??? that is abstracted to us
+    - Increase the security and confidentiality
+
+2. DATA  ENCAPSULATION -
+    - bundles the data and code working with that data in a single unit
+    - DATA HIDING
+    >> Implementation :
+        # Declare a variable as a PRIVATE
+        # then provide public getter and setters to modify and view of the variable value
+
+    - Loosely coupled
+    - better access control and security
+
+3. INHERITANCE - Code redundancy
+    - capability of a class to inherit properties from their Parent class
+    - It can inherit both functions and variables, so we dont have to define int the child classes
+    - can be inherited through the extends key word or through Interface
+
+    >> Types of inheritance
+        # single inher
+        # multilevel
+        # hierarchical
+        # multiple inheritance - through interface we can solve the DIAMOND problem
+
+    - code reusability
+    - we can achieve polymorphism using inheritance
