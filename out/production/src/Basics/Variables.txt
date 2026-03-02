@@ -15,3 +15,36 @@
         - represents ASCII value
         - range = 0 to 65535
         - Ex: ['a' = 97], ['A' = 65]
+
+    - byte
+        - 1 byte
+        - signed 2nd compliment
+        - range: -128 to 127
+        - default val = 0
+
+    - int
+        - 4 byte
+        - signed 2nd compliment
+        - range: -2^31 to (2^31) - 1
+        - default value = 0;
+
+    - short
+        - 2 bytes;
+        - signed 2nd complement;
+        - range: -32768 to 32767
+        - default val = 0;
+
+    - long
+        - 8 byte
+        - signed 2nd compliment;
+        - range: -2^63 to (2^63)-1
+        - default val = 0;
+        - Ex: 456L
+        `````````````````````````
+    - float
+        - 32 bit IEEE754 val
+        - Ex: 4567.876f
+
+    - double
+        - 64 bit IEEE754 val
+        - Ex: 3456879087654.8796543567890d
